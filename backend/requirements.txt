@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+pydantic
+Pillow
+huggingface_hub
+google-genai
+runwayml
